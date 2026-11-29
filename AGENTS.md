@@ -18,4 +18,11 @@ Default Role Split:
 - **Antigravity**: Primary feature development & implementation worker.
 - **Claude**: Verification, code review, testing, and deployment gate.
 - Explicit `to:` assignments in Mongo tasks take precedence over this default split.
+
+**Coding discipline (Karpathy Guidelines):**
+- **Think Before Coding**: State assumptions explicitly; surface ambiguity or tradeoffs (or file a `coordo decision`) instead of guessing silently.
+- **Simplicity First**: Write the minimum code that solves the task — no speculative features, single-use abstractions, or unrequested configurability.
+- **Surgical Changes**: Touch only what the task requires; preserve existing comments/style, don't refactor unrelated code, and clean up only orphans your changes created.
+- **Goal-Driven Execution**: Define verifiable success criteria (tests/checks) and loop until verified.
+
 <!-- coordo:end -->
